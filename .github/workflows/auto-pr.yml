@@ -37,6 +37,7 @@ jobs:
           JF_GIT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           oidc-provider-name: joestack
+          version: 3.6.0
           command: auto-pr
           component-name: ${{ github.event.inputs.component-name || github.event.client_payload.component-name }}
           affected-version: ${{ github.event.inputs.affected-version || github.event.client_payload.affected-version }}
